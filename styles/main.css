@@ -327,3 +327,10 @@ html { scroll-padding-top: calc(var(--header-height, 72px) + 20px); }
 @media (max-width: 360px) {
   .hero h1 { font-size: 2rem; }
 }
+
+
+/* Consultation booking */
+.booking-card { margin-top: 1.5rem; border-top: 3px solid var(--teal); }
+.booking-card h2 { font-size: var(--step-2); }
+.booking-card .btn { width: 100%; }
+.booking-card .small { margin: .85rem 0 0; }
