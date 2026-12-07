@@ -11,8 +11,11 @@
   <meta property="og:title" content="Publications | Sajjad Karimian">
   <meta property="og:description" content="Publications by Sajjad Karimian on health informatics, user-centred system design and trust in healthcare AI.">
   <meta property="og:url" content="https://www.sjka.site/publications.html">
-  <meta property="og:image" content="https://www.sjka.site/images/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://www.sjka.site/images/profile.jpg">
+  <meta property="og:image:alt" content="Portrait of Sajjad Karimian">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#14283C">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -20,7 +23,8 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles/main.css?v=20261207-xyz">
+  <link rel="stylesheet" href="styles/main.css?v=20261207-review">
+  <script src="scripts/site.js?v=20261207-review" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -30,7 +34,8 @@
         <img src="images/brand/logo-mark.svg" alt="" width="46" height="27">
         <span>Sajjad Karimian</span>
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="projects.html">Projects</a></li>
@@ -88,4 +93,5 @@
   </footer>
 </body>
 </html>
+
 
