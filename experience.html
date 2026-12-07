@@ -57,32 +57,32 @@
         <div><h2 id="exp-title">Work history</h2></div>
         <ol class="plain-list job-list">
           <li>
-            <div class="row-between"><h3>Research Assistant – Digital Health Business Analysis</h3><span class="when">Jan 2026 – Present · <span class="dur" data-start="2026-01">11 mos</span></span></div>
+            <div class="row-between"><h3>Research Assistant – Digital Health Business Analysis</h3><span class="when">Jan 2026 – Present</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">University College Dublin · gHealth Research Group · Full-time</p>
             <p class="muted" style="margin:0">Delivered an offline BIOTOPE PWA and VICTORY's Moodle platform with approximately 1,500 registered users through requirements analysis, solution assessment and AWS implementation. Contributed to a 73-response SUS evaluation of VICTORY; 91.8% agreed it was easy to use. BIOTOPE RCT deployment remains planned, subject to team review.</p>
           </li>
           <li>
-            <div class="row-between"><h3>Research Assistant – ID4AI Project</h3><span class="when">Sep 2024 – Nov 2026 · <span class="dur">2 yrs 3 mos</span></span></div>
+            <div class="row-between"><h3>Research Assistant – ID4AI Project</h3><span class="when">Sep 2024 – Nov 2026</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">University College Dublin · Part-time</p>
             <p class="muted" style="margin:0">Produced evidence syntheses and shared documentation to inform healthcare AI governance and inclusive-design research.</p>
           </li>
           <li>
-            <div class="row-between"><h3>Healthcare Business Analyst (Industrial Placement)</h3><span class="when">Sep 2024 – Jan 2025 · <span class="dur">5 mos</span></span></div>
+            <div class="row-between"><h3>Healthcare Business Analyst (Industrial Placement)</h3><span class="when">Sep 2024 – Jan 2025</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">St James's Hospital, Dublin · Part-time</p>
             <p class="muted" style="margin:0">Made gaps in clinical recording and CPE reporting visible through stakeholder interviews, workflow mapping and analysis of hospital data flows.</p>
           </li>
           <li>
-            <div class="row-between"><h3>Teaching Assistant</h3><span class="when">Jan 2024 – Feb 2026 · <span class="dur">2 yrs 2 mos</span></span></div>
+            <div class="row-between"><h3>Teaching Assistant</h3><span class="when">Jan 2024 – Feb 2026</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">University College Dublin · School of Computer Science · Part-time</p>
             <p class="muted" style="margin:0">Lab sessions for programming and data modules.</p>
           </li>
           <li>
-            <div class="row-between"><h3>IT Specialist</h3><span class="when">May 2023 – Sep 2023 · <span class="dur">5 mos</span></span></div>
+            <div class="row-between"><h3>IT Specialist</h3><span class="when">May 2023 – Sep 2023</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">Mashhad University of Medical Sciences · Dr Ali Shariati Hospital</p>
             <p class="muted" style="margin:0">Hospital IT support between clinical staff and technical teams.</p>
           </li>
           <li>
-            <div class="row-between"><h3>Web Department and Linux Server Administration</h3><span class="when">Aug 2015 – Aug 2022 · <span class="dur">7 yrs 1 mo</span></span></div>
+            <div class="row-between"><h3>Web Department and Linux Server Administration</h3><span class="when">Aug 2015 – Aug 2022</span></div>
             <p class="tl-org" style="margin:.15rem 0 .35rem">Gostareh Danesh, Mashhad · Part-time</p>
             <p class="muted" style="margin:0">Seven years part-time: web department, then Linux servers for hosting, email and security.</p>
           </li>
@@ -159,16 +159,6 @@
       </ul>
     </div>
   </footer>
-  <script>
-  document.querySelectorAll(".dur[data-start]").forEach(function (el) {
-    var p = el.dataset.start.split("-"), now = new Date();
-    var n = (now.getFullYear() - +p[0]) * 12 + now.getMonth() - (+p[1] - 1) + 1;
-    var y = Math.floor(n / 12), m = n % 12, out = [];
-    if (y) out.push(y + (y > 1 ? " yrs" : " yr"));
-    if (m) out.push(m + (m > 1 ? " mos" : " mo"));
-    if (n > 0) el.textContent = out.join(" ");
-  });
-  </script>
 </body>
 </html>
 
