@@ -20,7 +20,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main.css?v=20261207-xyz">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -50,10 +50,10 @@
           <span class="eyebrow">Dublin, Ireland</span>
           <h1 id="hero-title">Sajjad Karimian</h1>
           <p class="role">Digital Health Business Analyst</p>
-          <p class="role-sub">Technical BA · AI Implementation · RAG &amp; LLM Solutions</p>
-          <p class="lead">I work across the full path from a healthcare problem to a working digital solution: requirements and process mapping with clinical teams, platform configuration and deployment, and the implementation of AI in clinical settings.</p>
+          <p class="role-sub">Technical BA · Health Informatics · Clinical AI Implementation</p>
+          <p class="lead">I turn clinical and organisational needs into agreed requirements, clearer workflows and working digital health platforms. At UCD, I have delivered an offline clinical AI application and an international education platform, using stakeholder input and usability evidence to guide implementation.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="files/Sajjad_Karimian_CV.pdf">Download CV <span class="visually-hidden">(PDF, 3 pages)</span><span aria-hidden="true" class="small" style="font-weight:500;opacity:.8">PDF</span></a>
+            <a class="btn btn-primary" href="files/Sajjad_Karimian_CV.pdf?v=20261207-xyz">Download CV <span class="visually-hidden">(PDF, 2 pages)</span><span aria-hidden="true" class="small" style="font-weight:500;opacity:.8">PDF</span></a>
             <a class="btn btn-secondary" href="projects.html">See my projects</a>
           </div>
           <ul class="hero-links" aria-label="Profiles">
@@ -74,11 +74,22 @@
       </div>
     </section>
 
+    <section class="evidence-band" aria-labelledby="evidence-title">
+      <div class="container">
+        <h2 id="evidence-title" class="visually-hidden">Evidence from delivered projects</h2>
+        <ul class="evidence-grid">
+          <li><a href="projects.html#victory"><strong>~1,500</strong><span>Registered users on the VICTORY platform</span></a></li>
+          <li><a href="projects.html#victory"><strong>91.8%</strong><span>Found VICTORY easy to use, among 73 SUS respondents</span></a></li>
+          <li><a href="projects.html#biotope"><strong>5 participants</strong><span>Informed BIOTOPE workflow and metadata changes</span></a></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section section-alt" aria-labelledby="what-title">
       <div class="container">
         <div class="section-head">
           <h2 id="what-title">What I bring</h2>
-          <p>Three kinds of work, usually on the same project.</p>
+          <p>Connecting stakeholder needs, implementation choices and user feedback.</p>
         </div>
         <div class="grid-3">
           <article class="card capability">
@@ -87,7 +98,7 @@
               <li>Requirements elicitation with clinical and research stakeholders</li>
               <li>Process and data-flow mapping with BPMN, UML and DFDs</li>
               <li>User acceptance testing and usability evaluation</li>
-              <li>BABOK-structured analysis documents</li>
+              <li>Requirements documentation and solution options</li>
             </ul>
           </article>
           <article class="card capability">
@@ -96,15 +107,15 @@
               <li>DHIS2, REDCap and Moodle configured and deployed on AWS</li>
               <li>Reporting dashboards in Apache Superset</li>
               <li>Python and SQL for data preparation and analysis</li>
-              <li>Seven years of part-time Linux server administration</li>
+              <li>Part-time web and Linux server experience, 2015–2022</li>
             </ul>
           </article>
           <article class="card capability">
             <h3>AI implementation</h3>
             <ul>
-              <li>Integrating machine learning models into clinical data capture</li>
-              <li>Retrieval-augmented generation (RAG) and LLM evaluation</li>
-              <li>Responsible use of AI in clinical settings</li>
+              <li>Integrating an existing predictive model into offline data capture</li>
+              <li>Offline workflows for settings with limited connectivity</li>
+              <li>Research on trust and governance in healthcare AI</li>
               <li>AI-assisted development, with my own review and testing</li>
             </ul>
           </article>
@@ -116,25 +127,25 @@
       <div class="container">
         <div class="section-head">
           <h2 id="work-title">Selected projects</h2>
-          <p>Systems I have analysed, delivered and evaluated with clinical users.</p>
+          <p>Delivered systems, the evidence behind them and my contribution.</p>
         </div>
         <div class="grid-3">
           <article class="card work-card">
             <span class="tag">BIOTOPE · Malawi · 2026</span>
-            <h3><a href="projects.html#biotope">AI-assisted pneumonia triage</a></h3>
-            <p>Deployed DHIS2 on AWS to capture data and run a machine learning model that flags children with severe pneumonia. Building a Superset dashboard over DHIS2 and REDCap.</p>
-            <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>DHIS2</li><li>REDCap</li><li>Superset</li><li>AWS</li></ul></div>
+            <h3><a href="projects.html#biotope">Offline clinical AI application</a></h3>
+            <p>Delivered an AWS-hosted PWA that captures clinical data and runs an existing risk model offline. Feedback from five participants informed workflow changes. Preparing for RCT deployment, subject to team review.</p>
+            <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>Requirements</li><li>Offline PWA</li><li>DHIS2</li><li>AWS</li></ul></div>
           </article>
           <article class="card work-card">
-            <span class="tag">VICTORY · 4 countries · 2026</span>
+            <span class="tag">VICTORY · International education · 2026</span>
             <h3><a href="projects.html#victory">Digital health education platform</a></h3>
-            <p>Business analyst for the project and lead on the production Moodle platform, used by around 1,500 users across partner universities.</p>
-            <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>Moodle</li><li>Requirements</li><li>SUS</li><li>Custom plugins</li></ul></div>
+            <p>Delivered and maintain a Moodle platform with approximately 1,500 registered users, from requirements and solution selection to AWS deployment, content support and usability evaluation.</p>
+            <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>Moodle</li><li>Requirements</li><li>AWS</li><li>SUS</li></ul></div>
           </article>
           <article class="card work-card">
             <span class="tag">Urmia, Iran · 2017 – 2020</span>
             <h3><a href="projects.html#dental">Dental image exchange system</a></h3>
-            <p>Gathered and prioritised requirements, ran focus groups and user testing, and evaluated the system after it went live in four radiology centres.</p>
+            <p>Supported a dental image exchange system used at four radiology centres within four weeks, through requirements, design specifications, prototype feedback and user acceptance testing. Published in Health Science Reports.</p>
             <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>Interviews</li><li>Use cases</li><li>ERD</li><li>UAT</li></ul></div>
           </article>
         </div>
@@ -163,7 +174,7 @@
             <div class="story-marker" aria-hidden="true"></div>
             <div class="story-card">
               <p class="story-meta"><span class="story-when">2015 – 2022</span><span class="story-place">Mashhad, Iran</span></p>
-              <h3>Seven years in web and server work</h3>
+              <h3>Web and Linux server administration</h3>
               <p>Part-time at Gostareh Danesh, first in the web department, then running Linux servers for web hosting, email and security. This is where I learned how systems are deployed and where they break.</p>
             </div>
           </li>
@@ -172,7 +183,7 @@
             <div class="story-card">
               <p class="story-meta"><span class="story-when">2017 – 2020</span><span class="story-place">Urmia, Iran</span></p>
               <h3>Medical informatics, and a first system in clinical use</h3>
-              <p>MSc in Medical Informatics. For my thesis I gathered requirements, ran focus groups and user testing for a dental image exchange system that went live in four radiology centres.</p>
+              <p>MSc in Medical Informatics. For my thesis I gathered requirements, prepared design specifications and evaluated a dental image exchange system used at four radiology centres within four weeks.</p>
             </div>
           </li>
           <li class="story-step">
@@ -211,8 +222,8 @@
             <div class="story-marker" aria-hidden="true"></div>
             <div class="story-card">
               <p class="story-meta"><span class="story-when">Now</span><span class="story-place">Dublin, Ireland</span></p>
-              <h3>AI implementation</h3>
-              <p>Completing the Professional Academy Diploma in Digital Business Analysis and building a RAG system for a clinical use case. Open to Business Analyst, Technical BA and AI implementation roles.</p>
+              <h3>Digital health business analysis</h3>
+              <p>Completed the UCD Professional Academy Digital Business Analysis course; certificate pending issue. Preparing the BIOTOPE PWA for an RCT and developing my skills through personal, AI-assisted LLM projects. Interested in Digital Health Business Analyst and Technical BA roles.</p>
             </div>
           </li>
           </ol>
@@ -225,11 +236,11 @@
         <div class="cta-band">
           <div>
             <h2 id="cta-title">Working on a digital health or healthcare AI project?</h2>
-            <p>I am open to Business Analyst, Technical BA and AI implementation roles in digital health.</p>
+            <p>I am interested in Digital Health Business Analyst and Technical BA roles, connecting healthcare needs with practical implementation.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="contact.html">Get in touch</a>
-            <a class="btn btn-secondary" href="files/Sajjad_Karimian_CV.pdf">Download CV (PDF)</a>
+            <a class="btn btn-secondary" href="files/Sajjad_Karimian_CV.pdf?v=20261207-xyz">Download CV (PDF)</a>
           </div>
         </div>
       </div>
@@ -243,7 +254,7 @@
         <li><a href="mailto:sajjad.karimian94@gmail.com">Email</a></li>
         <li><a href="https://www.linkedin.com/in/sajjad-karimian">LinkedIn</a></li>
         <li><a href="https://github.com/sajjadkarimian">GitHub</a></li>
-        <li><a href="files/Sajjad_Karimian_CV.pdf">CV (PDF)</a></li>
+        <li><a href="files/Sajjad_Karimian_CV.pdf?v=20261207-xyz">CV (PDF)</a></li>
       </ul>
     </div>
   </footer>
@@ -284,3 +295,4 @@
   </script>
 </body>
 </html>
+

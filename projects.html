@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Sajjad Karimian</title>
-  <meta name="description" content="Projects by Sajjad Karimian: DHIS2 and Superset for AI-assisted pneumonia triage, a Moodle platform for healthcare education, REDCap on AWS, a dental image exchange system, and course and personal projects.">
+  <meta name="description" content="Digital health case studies: an offline clinical AI PWA, VICTORY Moodle delivery and usability evidence, research data platforms, and a published dental image exchange study.">
   <link rel="canonical" href="https://www.sjka.site/projects.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sajjad Karimian">
   <meta property="og:title" content="Projects | Sajjad Karimian">
-  <meta property="og:description" content="Projects by Sajjad Karimian: DHIS2 and Superset for AI-assisted pneumonia triage, a Moodle platform for healthcare education, REDCap on AWS, a dental image exchange system, and course and personal projects.">
+  <meta property="og:description" content="Digital health case studies: an offline clinical AI PWA, VICTORY Moodle delivery and usability evidence, research data platforms, and a published dental image exchange study.">
   <meta property="og:url" content="https://www.sjka.site/projects.html">
   <meta property="og:image" content="https://www.sjka.site/images/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main.css?v=20261207-xyz">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -47,44 +47,71 @@
     <section class="page-intro">
       <div class="container">
         <h1>Projects</h1>
-        <p>Work projects first, then course, personal and research projects. Each one shows the problem, what I did and the result.</p>
+        <p>Digital health delivery, supported by concrete outputs and user feedback. Each case study explains the result, my contribution and its current status.</p>
         <nav class="jump" aria-label="On this page"><a href="#work-title">Work projects</a><a href="#other-title">Course, personal and research projects</a></nav>
       </div>
     </section>
 
     <section class="section" aria-labelledby="work-title">
       <div class="container">
-        <div class="section-head"><h2 id="work-title">Work projects</h2><p>Systems delivered for real users at University College Dublin, St James's Hospital and in Iran.</p></div>
+        <div class="section-head"><h2 id="work-title">Work projects</h2><p>Professional projects at UCD and St James's Hospital, followed by my published MSc case study.</p></div>
 
           <article class="project" id="biotope" aria-labelledby="biotope-t">
-            <div class="project-head"><h3 id="biotope-t">BIOTOPE / iCHIS+: AI-assisted pneumonia triage</h3><span class="project-tag">UCD School of Medicine · Malawi · 2026</span></div>
-            <dl><dt>Problem</dt><dd>Community health workers in Malawi need to capture clinical data and identify children with pneumonia who are at serious risk of needing hospital care. The project uses a machine learning model built for this purpose.</dd><dt>What I did</dt><dd><ul><li>Deployed and configured a DHIS2 instance on AWS for data capture and integration of the prediction model.</li><li>Fixed DHIS2 metadata import problems with Python scripts that cleaned the configuration files.</li><li>Wrote a BABOK-structured business analysis document and defined deployment options for research, offline and online use.</li><li>Traced delays in the AI prediction workflow to their root causes.</li></ul></dd><dt>Now</dt><dd>Building an Apache Superset reporting dashboard that reads from DHIS2 and REDCap through their APIs.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>DHIS2</li><li>REDCap</li><li>Apache Superset</li><li>AWS Lightsail</li><li>Python</li></ul></div><div class="link-row"><a href="https://www.ucd.ie/medicine/news/2026/newucd-ledaitooloutperformsexistingmethodsforidentifyingseverechildhoodpneumonia/">UCD news about the BIOTOPE model</a></div>
+            <div class="project-head"><h3 id="biotope-t">BIOTOPE / iCHIS+: offline clinical AI application</h3><span class="project-tag">UCD School of Medicine · 2026</span></div>
+            <p class="project-result">Delivered an offline PWA for clinical data capture and prediction, then refined the workflow using feedback from five participants at the intended study site.</p>
+            <p class="status-note">Status: tested by the team and at the intended site; preparing for RCT deployment, subject to team review.</p>
+            <dl>
+              <dt>Need</dt><dd>Users needed to capture clinical information and run an existing pneumonia risk model where internet access is limited. Offline model execution through the existing DHIS2 system would have required changes to that system.</dd>
+              <dt>Analysis</dt><dd>I elicited requirements with the project lead and team, documented them in a Word table, assessed implementation options and presented recommendations in a slide deck. We agreed on a progressive web app (PWA) for offline use.</dd>
+              <dt>Implementation</dt><dd>I designed and implemented the PWA on AWS S3 and CloudFront using AI-assisted development. It uses DHIS2 metadata to build forms, captures clinical information, runs the existing predictive model offline and synchronises data and results with DHIS2 when connectivity returns. The model was developed before I joined.</dd>
+              <dt>User feedback</dt><dd>Following my initial testing, a colleague facilitated testing by five people at the intended site. Their feedback informed metadata and workflow changes, including showing the risk result before the final medication-recording step.</dd>
+              <dt>Next stage</dt><dd>The planned randomised controlled trial has two arms: iCHIS and AI-enabled iCHIS+. Recording reasons for decisions that differ from the AI recommendation is a planned change. The team will review changes before trial deployment.</dd>
+            </dl>
+            <ul class="chips" aria-label="Tools and methods"><li>Requirements elicitation</li><li>Solution assessment</li><li>Offline PWA</li><li>DHIS2</li><li>AWS S3 / CloudFront</li><li>Usability feedback</li></ul>
+            <p class="link-row project-links"><a href="https://www.ucd.ie/medicine/news/2026/newucd-ledaitooloutperformsexistingmethodsforidentifyingseverechildhoodpneumonia/">UCD background on the BIOTOPE model</a></p>
           </article>
 
           <article class="project" id="victory" aria-labelledby="victory-t">
-            <div class="project-head"><h3 id="victory-t">VICTORY: digital health education platform</h3><span class="project-tag">UCD · partners in four countries · 2026</span></div>
-            <dl><dt>Problem</dt><dd>A healthcare education project needed a learning platform that partner universities could run and maintain.</dd><dt>What I did</dt><dd><ul><li>Acted as business analyst, working with stakeholders across four countries.</li><li>Led delivery of the production Moodle platform, from server setup to the learner experience.</li><li>Designed a custom Moodle plugin that groups enrolled courses by category, built without core changes so it survives upgrades.</li><li>Ran a usability evaluation with the System Usability Scale and prepared the ethics application for a usability study.</li></ul></dd><dt>Result</dt><dd>Live platform used by around 1,500 users.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>Moodle</li><li>Custom plugins</li><li>Requirements</li><li>SUS</li><li>Linux</li></ul></div><div class="link-row"><a href="https://victory-education.com">Live platform</a><a href="https://github.com/sajjadkarimian/Moodle-Plugins">Moodle plugins on GitHub</a></div>
+            <div class="project-head"><h3 id="victory-t">VICTORY: digital health education platform</h3><span class="project-tag">UCD · International education · 2026</span></div>
+            <p class="project-result">Delivered and maintain an AWS-hosted Moodle platform with approximately 1,500 registered users, from stakeholder requirements to deployment and ongoing support.</p>
+            <div class="study-finding"><strong>91.8% found the platform easy to use</strong><p>Among 73 respondents to the SUS section, 41.10% agreed and 50.68% strongly agreed with the ease-of-use statement.</p><p class="small">Source: VICTORY usability survey, December 2026 export, question 17, page 20. This percentage describes one SUS item; the report does not provide an overall SUS score.</p></div>
+            <dl>
+              <dt>Need</dt><dd>The project needed a practical online learning platform for international partner institutions and their learners.</dd>
+              <dt>Analysis</dt><dd>I worked with the project lead to clarify needs, assessed alternative solutions and presented the options in slides before implementing the agreed platform.</dd>
+              <dt>Delivery</dt><dd>I deployed Moodle on AWS and took responsibility for platform maintenance, updates, content support and user queries.</dd>
+              <dt>Evaluation</dt><dd>I contributed to usability evaluation and reporting. The survey provides user-reported evidence of ease of use; the registered-user count describes the scale of the platform.</dd>
+              <dt>Current status</dt><dd>Live platform with ongoing maintenance and support.</dd>
+            </dl>
+            <ul class="chips" aria-label="Tools and methods"><li>Stakeholder engagement</li><li>Solution assessment</li><li>Moodle</li><li>AWS</li><li>SUS</li></ul>
+            <p class="link-row project-links"><a href="https://victory-education.com">Visit VICTORY</a><a href="https://github.com/sajjadkarimian/Moodle-Plugins">Moodle plugin repository</a></p>
           </article>
 
           <article class="project" id="redcap" aria-labelledby="redcap-t">
-            <div class="project-head"><h3 id="redcap-t">REDCap on AWS</h3><span class="project-tag">UCD · research data capture</span></div>
-            <dl><dt>Problem</dt><dd>Research teams needed a secure, self-hosted platform to capture and manage study data.</dd><dt>What I did</dt><dd>Installed REDCap on AWS Lightsail and maintain it: server and environment, application configuration, updates and user onboarding.</dd><dt>Result</dt><dd>A live REDCap instance used by research staff, including for data capture on the BIOTOPE project.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>REDCap</li><li>AWS Lightsail</li><li>Linux</li></ul></div>
+            <div class="project-head"><h3 id="redcap-t">REDCap: research data capture and migration</h3><span class="project-tag">UCD · Research infrastructure</span></div>
+            <p class="project-result">Established a maintained REDCap environment, migrated data between servers and built study forms for research data collection.</p>
+            <dl><dt>My contribution</dt><dd>Server deployment, data migration, platform maintenance, form configuration and preparation of API access for reporting.</dd><dt>Reporting status</dt><dd>Dashboard reporting on RCT data is planned. REDCap and DHIS2 data are treated as separate sources.</dd></dl>
+            <ul class="chips" aria-label="Tools and methods"><li>REDCap</li><li>Data migration</li><li>Forms</li><li>API access</li><li>AWS</li></ul>
+          </article>
+
+          <article class="project" id="dashboards" aria-labelledby="dashboards-t">
+            <div class="project-head"><h3 id="dashboards-t">DHIS2 reporting with Apache Superset</h3><span class="project-tag">UCD · Dashboard implementation</span></div>
+            <p class="project-result">Deployed Apache Superset and built DHIS2 dashboards to establish the reporting foundation for the planned RCT.</p>
+            <dl><dt>Reporting needs</dt><dd>Project leads, data scientists and regional managers need visibility of encounters, referral rates, risk results and clinical decisions across the two trial arms.</dd><dt>Delivered</dt><dd>Superset deployment and initial DHIS2 dashboards.</dd><dt>Planned</dt><dd>The ETL implementation and reporting on live RCT data. These will be developed as the trial becomes active.</dd></dl>
+            <ul class="chips" aria-label="Tools and methods"><li>Reporting requirements</li><li>Apache Superset</li><li>DHIS2</li><li>AWS Lightsail</li></ul>
           </article>
 
           <article class="project" id="dental" aria-labelledby="dental-t">
-            <div class="project-head"><h3 id="dental-t">Dental image exchange and management system</h3><span class="project-tag">MSc thesis · Urmia, Iran · 2017 – 2020</span></div><p class="label-note">My role: requirements, design specifications, focus groups, user acceptance testing and evaluation.</p>
-            <dl><dt>Problem</dt><dd>Dental radiology images in Urmia's private sector were exchanged on film and paper. Patients carried images between radiology centres and dentists, and images were lost or damaged.</dd><dt>Stakeholders</dt><dd>Dentists, radiologists, radiology assistants and patients.</dd><dt>Elicitation</dt><dd>Semi-structured interviews and observation of how dentists order and review radiology exams. Requirements were ranked by how often users raised them.</dd><dt>Top requirements</dt><dd>Ease of use and a user-friendly interface first, followed by speed, security, communication, notifications and a mobile app.</dd><dt>Design</dt><dd>Use case diagrams and an entity-relationship diagram (ERD). Development was outsourced to a developer, working from these specifications.</dd><dt>Validation</dt><dd>A 10-person focus group reviewed the prototype over several rounds until users were satisfied. I then ran user acceptance testing and a formative evaluation in the first month of live use, followed by a questionnaire with 40 respondents.</dd><dt>Result</dt><dd>In the first month the system was used by 4 radiology centres, 9 dentists and 50 patients. 52.5% of users accessed it on a computer and 40% on a mobile phone. Users reported central image storage, fewer lost or damaged images and less radiation exposure for patients.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>Interviews</li><li>Observation</li><li>Use cases</li><li>ERD</li><li>Focus groups</li><li>UAT</li></ul></div><div class="link-row"><a href="https://doi.org/10.1002/hsr2.1760">Published in Health Science Reports, 2023</a></div>
+            <div class="project-head"><h3 id="dental-t">Dental image exchange and management system</h3><span class="project-tag">MSc thesis · Urmia, Iran · 2017 – 2020</span></div><p class="project-result">Supported delivery of a system used at four radiology centres within four weeks through requirements, design specifications and user evaluation, as reported in the published study.</p><p class="label-note">MSc research project. My role: requirements, design specifications, prototype feedback, user acceptance testing and evaluation.</p>
+            <dl><dt>Problem</dt><dd>Dental radiology images in Urmia's private sector were exchanged on film and paper. Patients carried images between radiology centres and dentists, and images were lost or damaged.</dd><dt>Stakeholders</dt><dd>Dentists, radiologists, radiology assistants and patients.</dd><dt>Elicitation</dt><dd>Semi-structured interviews and observation of how dentists order and review radiology exams. Requirements were ranked by how often users raised them.</dd><dt>Top requirements</dt><dd>Ease of use and a user-friendly interface first, followed by speed, security, communication, notifications and a mobile app.</dd><dt>Design</dt><dd>Use case diagrams and an entity-relationship diagram (ERD). Development was outsourced to a developer, working from these specifications.</dd><dt>Validation</dt><dd>A 10-person focus group reviewed the prototype over several rounds until users were satisfied. I then ran user acceptance testing and a formative evaluation in the first month of live use, followed by a questionnaire with 40 respondents.</dd><dt>Result</dt><dd>In the first month the system was used by 4 radiology centres, 9 dentists and 50 patients. 52.5% of users accessed it on a computer and 40% on a mobile phone. The study evaluated user experience and the practical use of centralised image access.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>Interviews</li><li>Observation</li><li>Use cases</li><li>ERD</li><li>Focus groups</li><li>UAT</li></ul></div><div class="link-row"><a href="https://doi.org/10.1002/hsr2.1760">Published in Health Science Reports, 2023</a></div>
           </article>
 
           <article class="project" id="st-james" aria-labelledby="st-james-t">
-            <div class="project-head"><h3 id="st-james-t">Clinical data flow and reporting analysis</h3><span class="project-tag">St James's Hospital · 2024 – 2025</span></div>
-            <dl><dt>Problem</dt><dd>Fragmented data collection and unclear reporting accountability, with gaps between what was recorded and what was clinically meaningful. The work included reporting of CPE (Carbapenemase-Producing Enterobacterales).</dd><dt>What I did</dt><dd>Elicited requirements from clinical and operational staff, mapped workflows and data flows across departments, and documented reporting standards.</dd><dt>Result</dt><dd>Workflow maps and structured outputs that showed where data quality broke down, used by senior clinical and operational stakeholders. Presented at HEPS 2025.</dd></dl>
+            <div class="project-head"><h3 id="st-james-t">Clinical data flow and reporting analysis</h3><span class="project-tag">St James's Hospital · Placement · 2024–2025</span></div>
+            <p class="project-result">Made gaps in clinical recording and CPE reporting visible through stakeholder interviews, workflow mapping and data-flow analysis.</p>
+            <dl><dt>Need</dt><dd>Clinical and operational teams needed a clearer view of data collection, reporting responsibilities and information quality, including CPE (Carbapenemase-Producing Enterobacterales) reporting.</dd><dt>My contribution</dt><dd>Elicited requirements, mapped workflows and data flows across departments, and translated findings into reporting standards and analytical outputs for stakeholder review.</dd><dt>Evidence</dt><dd>Documented workflow maps and reporting outputs. Related hospital fieldwork was presented at HEPS 2025.</dd></dl>
           </article>
 
-          <article class="project" id="rag" aria-labelledby="rag-t">
-            <div class="project-head"><h3 id="rag-t">Retrieval-augmented generation for a clinical use case</h3><span class="project-tag">UCD · in progress</span></div>
-            <dl><dt>What I am doing</dt><dd>Building a RAG system using open-source LLMs deployed on AWS, and evaluating models against each other. The use case is not public yet.</dd></dl><div style="margin-bottom:1rem"><ul class="chips" aria-label="Tools and methods"><li>RAG</li><li>Open-source LLMs</li><li>AWS</li><li>Python</li></ul></div>
-          </article>
+
       </div>
     </section>
 
@@ -92,6 +119,12 @@
       <div class="container">
         <div class="section-head"><h2 id="other-title">Course, personal and research projects</h2><p>Work done to learn a method or answer a research question, labelled as such.</p></div>
         <div class="grid-2">
+          <article class="card work-card" id="rag" aria-labelledby="rag-t">
+            <span class="tag">Personal learning project · AI-assisted development</span>
+            <h3 id="rag-t">Document-based LLM question answering</h3>
+            <p>Created a local LLM demonstration that answers questions using a prepared set of documents. I used AI assistance to build it and can explain the overall question-to-answer flow. This is an educational prototype.</p>
+            <div class="stack"><ul class="chips" aria-label="Focus areas"><li>Local LLM</li><li>Document Q&amp;A</li><li>AI-assisted development</li></ul></div>
+          </article>
           <article class="card work-card">
             <span class="tag">IBM Business Analyst capstone · fictional hospital</span>
             <h3>HealthFirst Care: operational efficiency</h3>
@@ -102,7 +135,7 @@
           <article class="card work-card">
             <span class="tag">Personal project · built with AI-assisted development</span>
             <h3>LLM business analyst assistant</h3>
-            <p>A command-line tool that turns a business requirement into a user story, acceptance criteria and clarification questions, using a local model (Qwen3 8B on Ollama). Outputs are validated with Pydantic, saved as JSON with a human review status, and covered by pytest tests.</p>
+            <p>Built an AI-assisted command-line prototype that turns a requirement into a user story, acceptance criteria and clarification questions using a local model. The project explores structured outputs and human review as part of my learning.</p>
             <div class="stack"><ul class="chips" aria-label="Tools and methods"><li>Python</li><li>Ollama</li><li>Qwen3 8B</li><li>Pydantic</li><li>pytest</li></ul>
             <p style="margin:1rem 0 0"><a href="https://github.com/sajjadkarimian/LLM-BA-Assistant">View on GitHub<span class="visually-hidden">: LLM business analyst assistant</span></a></p></div>
           </article>
@@ -129,11 +162,11 @@
         <div class="cta-band">
           <div>
             <h2 id="cta-title">Working on a digital health or healthcare AI project?</h2>
-            <p>I am open to Business Analyst, Technical BA and AI implementation roles in digital health.</p>
+            <p>I am interested in Digital Health Business Analyst and Technical BA roles, connecting healthcare needs with practical implementation.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="contact.html">Get in touch</a>
-            <a class="btn btn-secondary" href="files/Sajjad_Karimian_CV.pdf">Download CV (PDF)</a>
+            <a class="btn btn-secondary" href="files/Sajjad_Karimian_CV.pdf?v=20261207-xyz">Download CV (PDF)</a>
           </div>
         </div>
       </div>
@@ -147,9 +180,10 @@
         <li><a href="mailto:sajjad.karimian94@gmail.com">Email</a></li>
         <li><a href="https://www.linkedin.com/in/sajjad-karimian">LinkedIn</a></li>
         <li><a href="https://github.com/sajjadkarimian">GitHub</a></li>
-        <li><a href="files/Sajjad_Karimian_CV.pdf">CV (PDF)</a></li>
+        <li><a href="files/Sajjad_Karimian_CV.pdf?v=20261207-xyz">CV (PDF)</a></li>
       </ul>
     </div>
   </footer>
 </body>
 </html>
+

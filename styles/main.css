@@ -256,3 +256,25 @@ textarea { min-height: 170px; resize: vertical; }
 .story-js .story-step.is-visible .story-card { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .story-js .story-step .story-card { opacity: 1; transform: none; } }
 .story-step[data-move] .story-marker { top: 3.95rem; }
+
+
+
+/* Delivery evidence and case studies */
+.evidence-band { padding: 1.75rem 0; border-top: 1px solid var(--line); background: var(--teal-tint); }
+.evidence-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; padding: 0; margin: 0; }
+.evidence-grid li { margin: 0; }
+.evidence-grid a { display: block; color: var(--navy); text-decoration: none; border-radius: var(--radius-sm); }
+.evidence-grid a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.evidence-grid strong { display: block; font-size: clamp(1.6rem, 2.4vw, 2rem); line-height: 1.2; margin-bottom: .4rem; font-weight: 700; }
+.evidence-grid span { display: block; font-size: .95rem; max-width: 32ch; }
+.project-result { max-width: 76ch; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+.status-note { padding: .65rem .85rem; background: var(--bg-alt); border-left: 3px solid var(--navy); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: .95rem; }
+.study-finding { padding: 1rem 1.25rem; background: var(--teal-tint); border-left: 3px solid var(--teal); margin: 1.25rem 0; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.study-finding > strong { display: block; margin-bottom: .35rem; }
+.study-finding p { margin-bottom: .5rem; max-width: 76ch; }
+.study-finding p:last-child { margin-bottom: 0; }
+.project-links { margin: 1rem 0 0; }
+@media (max-width: 640px) {
+  .evidence-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+  .evidence-grid span { max-width: none; }
+}
